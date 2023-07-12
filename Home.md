@@ -138,8 +138,8 @@ Custom objects and links will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          |                                                                                  icon                                                                                   | Custom object type     | 
 | ------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------|
-| 2123111     |                                                            <img src="" alt="JSR 168" width="32" height="32">                                                            | JSR-168 Portlet        |
-| 2123112     |                                                            <img src="" alt="JSR 168" width="32" height="32">                                                            | JSR-286 Portlet        |
+| 2123111     |                                                            <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.portlet.definition/main/Configuration/Languages/JavaPortlet/res/JSR168Portlet.ico" alt="JSR 168" width="32" height="32">                                                            | JSR-168 Portlet        |
+| 2123112     |                                                            <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.portlet.definition/main/Configuration/Languages/JavaPortlet/res/JSR286Portlet.ico" alt="JSR 286" width="32" height="32">                                                            | JSR-286 Portlet        |
 
  
 
